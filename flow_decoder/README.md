@@ -27,6 +27,13 @@ hf download hazyresearch/ncm-datasets --repo-type dataset --local-dir data
 
 Everything ran on a single H100. Add `--wandb_project <name>` to log a run to Weights & Biases.
 
+The trained decoders are on Hugging Face, under the run names used below. With them, the evaluation commands run
+without training:
+
+```bash
+hf download davidknigge/ncm-flow-decoder --local-dir runs
+```
+
 ## Reproducing the post
 
 Each training run first needs its code cache: run the same command once with `--encode_only`.
